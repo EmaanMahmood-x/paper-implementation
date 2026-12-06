@@ -70,10 +70,3 @@ I expected to land close to the paper. I did for one variant, and not for the ot
 5. *Overfitting.* BERT reached 98-99% accuracy on training data but stayed around 83-85% on validation data, and validation loss rose after the first epoch. Oversampling repeats tweets, which probably made the model memorise.
 6. *One run each.* Every number is a single run with one random seed, so small gaps should not be trusted.
 
-**What I would do next.** Repeat each experiment with several seeds, balance only after splitting, and try a dataset where emojis are more common.
-
-## Notes
-- The paper's code and EMOJIXT dictionary are not published; Variant III uses our own smaller dictionary.
-- SMOTE is applied to training data only. BERT uses random oversampling.
-- Variant III BERT was trained for 3 epochs; Variants I and II for 10.
-- BERT results are imported into the MLflow notebook as entries tagged `imported_from_gpu_run`, with no saved model.
